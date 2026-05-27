@@ -130,7 +130,7 @@ int readFloat(float *var){
 // Ademas verifica su rango de valor.
 int readFloatRange(float *var, float min, float max){
 
-        //campos
+    //campos
     const int buffer_size= 8;
     char buffer[buffer_size];
     char *aux;
